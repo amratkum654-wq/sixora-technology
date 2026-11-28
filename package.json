@@ -1,0 +1,16 @@
+{
+  "name": "sixora-technologies",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "setup": "node scripts/setup.mjs",
+    "dev": "node scripts/dev.mjs",
+    "build": "node scripts/build.mjs",
+    "test": "node --test",
+    "check": "node --check script.js && node --check public-auth.js && node --check customer/supabase-config.js && node --check customer/services.js && node --check customer/auth.js && node --check customer/dashboard.js && node --check customer/project.js && node --check founder/founder.js && node --check scripts/env.mjs && node --check scripts/setup.mjs && node --check scripts/dev.mjs && node --check scripts/build.mjs && node --check scripts/check-routes.mjs",
+    "check:routes": "node scripts/check-routes.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
